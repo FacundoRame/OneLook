@@ -11,7 +11,7 @@ navegador. Los datos se guardan en el navegador o en una carpeta compartida.
 
 ## Demostración
 
-El archivo `OneLook_demo_publica.html` trae datos **ficticios** de ejemplo
+El archivo `index.html` trae datos **ficticios** de ejemplo
 (piezas, proveedores y alternativas inventados) para mostrar el funcionamiento.
 No contiene información real ni confidencial de ninguna empresa.
 
